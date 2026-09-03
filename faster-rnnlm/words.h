@@ -27,7 +27,7 @@ class Vocabulary {
   // Returns a word by its index; for invalid indices NULL pointer is returned
   const char* GetWordByIndex(WordIndex index) const;
 
-  // Returns a frequence of a word by its index; for invalid indices - UB
+  // Returns a frequency of a word by its index; for invalid indices - UB
   int64_t GetWordFrequency(WordIndex index) const { return words_[index].freq; }
 
   // Reads the vocabulary from the file
@@ -60,7 +60,7 @@ class Vocabulary {
 };
 
 
-// Reads space-serated words from a file
+// Reads space-separated words from a file
 //  - adds </s> to end of each line
 //  - empty lines are skipped
 class WordReader {

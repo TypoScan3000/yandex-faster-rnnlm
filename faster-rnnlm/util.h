@@ -124,7 +124,7 @@ inline void ShrinkMatrix(Eigen::Ref<RowMatrix> matrix, Real max_abs) {
 }
 
 
-// The class stores and applies gradients of some network paramaters
+// The class stores and applies gradients of some network parameters
 template<class Matrix>
 class WeightMatrixUpdater {
  public:

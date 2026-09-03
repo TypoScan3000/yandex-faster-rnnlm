@@ -18,7 +18,7 @@ static const uint64_t PRIMES[] = {
     940740127, 953085797, 985184539, 990122807};
 static const uint64_t PRIMES_SIZE = sizeof(PRIMES) / sizeof(PRIMES[0]);
 
-// Calculate hashes of ngrams that preceeds word_index in the sentence
+// Calculate hashes of ngrams that precede word_index in the sentence
 //
 // Fills ngram_hashes array with numbers in {0, 1, ..., max_hash_index - 1}
 // If add_padding then dummy -1 words are added to the beginning of the sentence

@@ -23,7 +23,7 @@ struct IActivation;
 //   W = syn_rec_                   - recurrent weights
 //
 //
-// The following constrains hold:
+// The following constraints hold:
 //  h_{-1} = 0 (vector of zeros)
 //  h_{t} = f(V * x_{t} + W * h_{t - 1})
 class SimpleRecurrentLayer : public IRecLayer {

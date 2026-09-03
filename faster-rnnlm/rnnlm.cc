@@ -675,10 +675,10 @@ int main(int argc, char **argv) {
   opts.Echo("    ./rnnlm -rnnlm model_name -test test.txt -nce-accurate-test 1");
   opts.Echo();
   opts.Echo("All text corpora must be splitted by sentences (one sentence per line) and tokenized (separated by whitespaces");
-  // Ignore these flags for back compability
+  // Ignore these flags for back compatibility
   opts.Ignore("-nbest");
   opts.Ignore("-independent");
-  // Add alias for back compability
+  // Add alias for back compatibility
   opts.AddAlias("bptt-block", "bptt-skip");
 
   if (argc == 1) {
@@ -739,7 +739,7 @@ int main(int argc, char **argv) {
     if (maxent_hash_size) {
       // maxent option stores the size of the hash in millions
       maxent_hash_size *= 1000 * 1000;
-      // for back-compability
+      // for back-compatibility
       maxent_hash_size -= maxent_hash_size % vocab.size();
     }
     NNetConfig cfg = {

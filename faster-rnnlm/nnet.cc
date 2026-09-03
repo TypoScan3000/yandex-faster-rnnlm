@@ -11,7 +11,7 @@
 namespace {
 const uint64_t kVersionStepSize = 10000;
 const int kCurrentVersion = 6;
-const unsigned kMaxLayerTypeName = 64;  // maximum size of layer name type in bytes (including \0)
+const unsigned kMaxLayerTypeName = 64;  // maximum size of layer type name in bytes (including \0)
 const std::string kDefaultLayerType = "sigmoid";
 };  // unnamed namespace
 
@@ -114,7 +114,7 @@ NNet::~NNet() {
 
 void NNet::Init() {
   if (cfg.layer_type.size() + 1 > kMaxLayerTypeName) {
-    fprintf(stderr, "ERROR layer type name must be less then %d\n", kMaxLayerTypeName);
+    fprintf(stderr, "ERROR layer type name must be less than %d\n", kMaxLayerTypeName);
     exit(1);
   }
 
@@ -130,7 +130,7 @@ void NNet::Init() {
 
   rec_layer = CreateLayer(cfg.layer_type, cfg.layer_size, cfg.layer_count);
   if (rec_layer == NULL) {
-    fprintf(stderr, "ERROR failid to create a recurrent layer of type '%s'",
+    fprintf(stderr, "ERROR failed to create a recurrent layer of type '%s'",
         cfg.layer_type.c_str());
     exit(1);
   }

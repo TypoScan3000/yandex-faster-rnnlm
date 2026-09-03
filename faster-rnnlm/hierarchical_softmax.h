@@ -27,7 +27,7 @@ class HSTree {
   void Load(FILE* fo);
 
   // Make ME hash act like Bloom filter: if the weight is zero, it was probably
-  // never touched by training and this (an higher) ngrams
+  // never touched by training and this (and higher) ngrams
   // should not be considered for the target_word
   //
   // returns truncated maxent_order

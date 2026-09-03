@@ -78,7 +78,7 @@ IRecLayer* CreateSingleLayer(const std::string& layer_type, int layer_size, bool
       int context_size;
       if (FromString(layer_type.substr(offset), &context_size)) {
         if (context_size > layer_size) {
-          fprintf(stderr, "WARNING (SCRNLayer) context size must less than or equal to layer size\n");
+          fprintf(stderr, "WARNING (SCRNLayer) context size must be less than or equal to layer size\n");
           context_size = layer_size;
         }
         return new SCRNLayer(layer_size, context_size, !fast || !first_layer);

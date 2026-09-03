@@ -23,16 +23,16 @@ IRecLayer* CreateLayer(const std::string& layer_type, int layer_size, int layer_
 // IRecWeights stands for anything that could Dump to file and Load from file
 // It also must define function DiagonalInitialization to mimic initialization
 // from http://arxiv.org/pdf/1504.00941v2.pdf
-// If such initialization is not applicable the the method should do nothing
+// If such initialization is not applicable the method should do nothing
 //
 // Updaters (objects that could use weights to perform propagation)
 // - has 4 accessor methods returning state-per-timestamp matrices:
 //     GetInputMatrix()
-//       returns matrix where user have to put previous hidden states (inputs)
+//       returns matrix where user has to put previous hidden states (inputs)
 //     GetOutputMatrix()
-//       returns with outputs of the reccurent layer
+//       returns with outputs of the recurrent layer
 //     GetOutputGradMatrix()
-//       returns matrix where user have to put gradients
+//       returns matrix where user has to put gradients
 //       with respect to output layer
 //     GetInputGradMatrix()
 //       returns matrix with gradients over the GetInputMatrix()
@@ -85,7 +85,7 @@ class IRecUpdater {
   virtual void ForwardSubSequence(int start, int steps) = 0;
 
   // Returns list of pointers on updates
-  // The order must much one in corresponding methods in weight class
+  // The order must match one in corresponding methods in weight class
   virtual std::vector<WeightMatrixUpdater<RowMatrix>*> GetMatrices() = 0;
   virtual std::vector<WeightMatrixUpdater<RowVector>*> GetVectors() = 0;
 

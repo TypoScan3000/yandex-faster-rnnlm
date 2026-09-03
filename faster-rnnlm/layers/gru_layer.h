@@ -27,10 +27,10 @@
 //   b^{u} = bias_update_
 //   b^{r} = bias_reset_
 //
-// The following constrains hold:
+// The following constraints hold:
 //  h_{-1} = 0 (vector of zeros)
 //  u_{t} = \sigma(I^u x_t + W^u h_{t - 1} + b^u)
-//  r_{t} = \sigma(I^u x_t + W^r h_{t - 1} + b^r)
+//  r_{t} = \sigma(I^r x_t + W^r h_{t - 1} + b^r)
 //  p_{t} = r_t .*. h_{t - 1}   (elementwise multiplication)
 //  q_{t} = tanh(I^q x_t + W^q p_{t})
 //  h_{t} = h_{t - 1} .*. (1 - u_t) +  q_{t} .*. u_t

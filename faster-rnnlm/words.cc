@@ -33,7 +33,7 @@ void FseekOrDie(FILE* stream, long int offset, int whence, const std::string& fn
   }
 }
 
-// Read space-serated words from file; adds </s> to the end of each line
+// Read space-separated words from file; adds </s> to the end of each line
 WordReader::WordReader(const std::string& fname)
     : file_(fname.empty() ? stdin : fopen(fname.c_str(), "rb"))
     , pointer_(NULL)

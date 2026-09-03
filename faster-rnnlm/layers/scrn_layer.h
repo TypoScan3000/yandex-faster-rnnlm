@@ -26,7 +26,7 @@
 // Vectors:
 //   a = decay_context_      context_size
 //
-// The following constrains hold:
+// The following constraints hold:
 //  s_{-1} = 0 (vector of zeros)
 //  h_{-1} = 0 (vector of zeros)
 //  s_{t}  = (1 - a) .*. (B x_{t}) - a .*. s_{t-1}

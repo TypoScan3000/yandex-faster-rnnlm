@@ -10,7 +10,7 @@ SimpleRecurrentLayer::~SimpleRecurrentLayer() {
 }
 
 std::vector<RowMatrix*> SimpleRecurrentLayer::Weights::GetMatrices() {
-  // for backward compability no-input weihts case is treated specially
+  // for backward compatibility no-input weights case is treated specially
   std::vector<RowMatrix*> v;
   v.push_back(&syn_rec_);
   if (use_input_weights_) {
@@ -85,7 +85,7 @@ void SimpleRecurrentLayer::Updater::BackwardSequence(
   }
 
   // output_g_[t] is a gradient with respect to h_{t} (i.e. dL/dh_{t} ),
-  // but it is calculated using output[t - 1] rather then output[t]
+  // but it is calculated using output[t - 1] rather than output[t]
   // To take this into account we strip the first line of the output_g_
   syn_rec_.GetGradients()->noalias() =
       output_g_.middleRows(1, steps - 1).transpose()
